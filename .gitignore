@@ -31,3 +31,8 @@ Thumbs.db
 _scripts/out/
 _scripts/out2/
 _scripts/optimized/
+
+# Catálogos originais (material de referência local — não vão pro deploy)
+# Cloudflare Pages rejeita arquivos individuais > 25 MiB (ver framework 5.0.4)
+Catalogo-*.pdf
+*.pdf
