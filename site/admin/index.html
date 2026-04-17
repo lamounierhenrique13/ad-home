@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — AD Home Design</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Quill.js (editor visual) -->
+  <link href="https://cdn.quilljs.com/1.3.7/quill.snow.css" rel="stylesheet">
+  <script src="https://cdn.quilljs.com/1.3.7/quill.min.js"></script>
+
+  <style>
+    :root {
+      --terracotta: #B35A3A; --terracotta-dark: #7A3A22;
+      --bark: #2D2419; --clay: #5A4A35; --stone: #8A7A65;
+      --sand: #E8DFD0; --ivory: #F0EDE8; --cream: #FAF8F5;
+      --moss: #6B7A4F; --err: #A93A1A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--bark); min-height: 100vh; }
+    a { color: inherit; }
+
+    .wrap { max-width: 960px; margin: 0 auto; padding: 48px 24px; }
+    .admin-title { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 2.4rem; color: var(--bark); margin-bottom: 4px; }
+    .admin-title em { color: var(--terracotta); font-style: italic; }
+    .admin-sub { font-size: 0.88rem; color: var(--stone); margin-bottom: 40px; }
+
+    /* Login */
+    .login-card { max-width: 420px; margin: 80px auto; background: var(--ivory); padding: 40px; border-top: 3px solid var(--terracotta); }
+    .login-card h1 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.8rem; margin-bottom: 20px; text-align: center; }
+    .login-card h1 em { color: var(--terracotta); font-style: italic; }
+    .form-row { margin-bottom: 18px; }
+    .form-row label { display: block; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--clay); margin-bottom: 8px; }
+    .form-row input, .form-row select, .form-row textarea {
+      width: 100%; padding: 12px 14px; border: 1px solid var(--sand);
+      font-family: inherit; font-size: 0.95rem; background: var(--cream);
+      color: var(--bark); outline: none; transition: border 0.2s;
+    }
+    .form-row input:focus, .form-row select:focus, .form-row textarea:focus { border-color: var(--terracotta); }
+    .btn-action {
+      padding: 12px 26px; background: var(--terracotta); color: var(--cream);
+      border: none; font-family: inherit; font-weight: 500; font-size: 0.78rem;
+      letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-action:hover { background: var(--terracotta-dark); }
+    .btn-action:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-secondary {
+      padding: 12px 26px; background: transparent; color: var(--bark);
+      border: 1px solid var(--sand); font-family: inherit; font-weight: 500;
+      font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase;
+      cursor: pointer; transition: border 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--terracotta); color: var(--terracotta); }
+
+    .alert { padding: 12px 16px; margin: 12px 0; border-radius: 4px; font-size: 0.9rem; }
+    .alert.error { background: #fdf0ed; color: var(--err); border: 1px solid #e5b4a7; }
+    .alert.success { background: #f0f8ed; color: #3a5530; border: 1px solid #c9ddc3; }
+
+    /* Dashboard */
+    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 36px; padding-bottom: 18px; border-bottom: 1px solid var(--sand); }
+    .tabs { display: flex; gap: 6px; margin-bottom: 30px; border-bottom: 1px solid var(--sand); }
+    .tab {
+      padding: 12px 20px; background: none; border: none; border-bottom: 2px solid transparent;
+      font-family: inherit; font-weight: 500; font-size: 0.78rem; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--stone); cursor: pointer; transition: all 0.2s;
+    }
+    .tab:hover { color: var(--bark); }
+    .tab.active { color: var(--terracotta); border-bottom-color: var(--terracotta); }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    .article-list { display: flex; flex-direction: column; gap: 10px; }
+    .article-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 14px 18px; background: var(--ivory); border-left: 3px solid var(--terracotta);
+      transition: transform 0.2s;
+    }
+    .article-row:hover { transform: translateX(3px); }
+    .article-row .slug { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; }
+    .article-row a { color: var(--terracotta); text-decoration: none; font-size: 0.82rem; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width: 600px) { .grid-2 { grid-template-columns: 1fr; } }
+
+    .editor-wrap { background: var(--cream); border: 1px solid var(--sand); }
+    #editor { min-height: 320px; font-family: 'Lora', serif; font-size: 1rem; }
+    .ql-toolbar { border-color: var(--sand) !important; background: var(--ivory); }
+    .ql-container { border-color: var(--sand) !important; }
+
+    .faq-block { padding: 16px; background: var(--ivory); margin-bottom: 10px; border-left: 3px solid var(--moss); }
+    .faq-block label { font-size: 0.66rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--moss); margin-bottom: 6px; display: block; }
+
+    .preview-modal {
+      position: fixed; inset: 0; background: rgba(45,36,25,0.6); z-index: 1000;
+      display: none; align-items: center; justify-content: center; padding: 20px;
+    }
+    .preview-modal.active { display: flex; }
+    .preview-inner {
+      max-width: 780px; width: 100%; max-height: 90vh; overflow-y: auto;
+      background: var(--cream); padding: 40px; border-radius: 4px;
+    }
+    .preview-inner h2 { font-family: 'Cormorant Garamond', serif; font-weight: 500; margin: 24px 0 12px; }
+    .preview-inner p { font-family: 'Lora', serif; font-size: 1.05rem; line-height: 1.8; margin-bottom: 18px; color: var(--clay); }
+    .preview-close {
+      position: absolute; top: 20px; right: 20px;
+      background: var(--terracotta); color: var(--cream); border: none; padding: 8px 14px;
+      font-family: inherit; cursor: pointer; font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Login Screen -->
+  <div id="loginScreen">
+    <div class="login-card">
+      <h1>Admin <em>AD Home</em></h1>
+      <p style="text-align:center; color:var(--stone); font-size:0.9rem; margin-bottom: 28px;">Painel de publicação do blog</p>
+      <form id="loginForm">
+        <div class="form-row">
+          <label for="password">Senha</label>
+          <input type="password" id="password" required autofocus>
+        </div>
+        <div id="loginAlert"></div>
+        <button type="submit" class="btn-action" style="width:100%;">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dashboard (oculto até login) -->
+  <div id="dashboard" style="display:none;">
+    <div class="wrap">
+      <div class="top-bar">
+        <div>
+          <h1 class="admin-title">Admin <em>AD Home</em></h1>
+          <p class="admin-sub">Publicação de artigos do blog</p>
+        </div>
+        <button type="button" class="btn-secondary" id="logoutBtn">Sair</button>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="new">Novo artigo</button>
+        <button class="tab" data-tab="list">Artigos publicados</button>
+      </div>
+
+      <!-- Novo Artigo -->
+      <div class="tab-content active" id="tab-new">
+        <form id="articleForm">
+          <div class="grid-2">
+            <div class="form-row">
+              <label for="titulo">Título</label>
+              <input type="text" id="titulo" required maxlength="80">
+            </div>
+            <div class="form-row">
+              <label for="categoria">Categoria</label>
+              <select id="categoria" required>
+                <option value="">Selecione...</option>
+                <option>Processo Criativo</option>
+                <option>Materiais e Natureza</option>
+                <option>Decoração Consciente</option>
+                <option>Bastidores do Ateliê</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="metaDesc">Meta description (SEO, máx. 160 caracteres)</label>
+            <input type="text" id="metaDesc" maxlength="160">
+          </div>
+
+          <div class="form-row">
+            <label for="heroImageUrl">URL da imagem destaque (use uma já otimizada)</label>
+            <input type="url" id="heroImageUrl" placeholder="https://...">
+          </div>
+
+          <div class="form-row">
+            <label>Conteúdo</label>
+            <div class="editor-wrap">
+              <div id="editor"></div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label style="font-size:0.8rem;">Perguntas Frequentes (3 — obrigatório para SEO)</label>
+            <div class="faq-block">
+              <label>Pergunta 1</label>
+              <input type="text" id="q1" placeholder="Ex: Como encomendar uma peça?">
+              <label style="margin-top:10px;">Resposta 1</label>
+              <textarea id="a1" rows="2"></textarea>
+            </div>
+            <div class="faq-block">
+              <label>Pergunta 2</label>
+              <input type="text" id="q2">
+              <label style="margin-top:10px;">Resposta 2</label>
+              <textarea id="a2" rows="2"></textarea>
+            </div>
+            <div class="faq-block">
+              <label>Pergunta 3</label>
+              <input type="text" id="q3">
+              <label style="margin-top:10px;">Resposta 3</label>
+              <textarea id="a3" rows="2"></textarea>
+            </div>
+          </div>
+
+          <div id="publishAlert"></div>
+
+          <div style="display:flex; gap:12px; margin-top: 30px;">
+            <button type="button" class="btn-secondary" id="previewBtn">Pré-visualizar</button>
+            <button type="submit" class="btn-action" id="publishBtn">Publicar artigo</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Artigos Publicados -->
+      <div class="tab-content" id="tab-list">
+        <div id="articlesList" class="article-list">
+          <p style="color:var(--stone); font-style:italic;">Carregando...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Preview modal -->
+  <div class="preview-modal" id="previewModal">
+    <div class="preview-inner" id="previewInner"></div>
+  </div>
+
+  <script>
+    /* ═══ CONFIG ═══ */
+    var ADMIN_API = ''; // ex: https://adhome-admin.lamounier-henrique13.workers.dev
+
+    /* ═══ Auth ═══ */
+    function getToken() { return localStorage.getItem('ad_admin_token'); }
+    function setToken(t) { localStorage.setItem('ad_admin_token', t); }
+    function clearToken() { localStorage.removeItem('ad_admin_token'); }
+
+    function showLogin() {
+      document.getElementById('loginScreen').style.display = 'block';
+      document.getElementById('dashboard').style.display = 'none';
+    }
+    function showDashboard() {
+      document.getElementById('loginScreen').style.display = 'none';
+      document.getElementById('dashboard').style.display = 'block';
+      initEditor();
+      loadArticles();
+    }
+
+    async function verifyToken() {
+      var tok = getToken();
+      if (!tok || !ADMIN_API) return showLogin();
+      try {
+        var res = await fetch(ADMIN_API + '/auth/verify', {
+          headers: { 'Authorization': 'Bearer ' + tok }
+        });
+        if (res.ok) showDashboard();
+        else { clearToken(); showLogin(); }
+      } catch(e) { showLogin(); }
+    }
+
+    document.getElementById('loginForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      var pwd = document.getElementById('password').value;
+      var alert = document.getElementById('loginAlert');
+      alert.innerHTML = '';
+      if (!ADMIN_API) {
+        alert.innerHTML = '<div class="alert error">Worker admin ainda não configurado. Edite ADMIN_API no HTML.</div>';
+        return;
+      }
+      try {
+        var res = await fetch(ADMIN_API + '/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password: pwd })
+        });
+        var data = await res.json();
+        if (res.ok && data.token) { setToken(data.token); showDashboard(); }
+        else alert.innerHTML = '<div class="alert error">' + (data.error || 'Senha incorreta') + '</div>';
+      } catch(err) {
+        alert.innerHTML = '<div class="alert error">Erro de conexão: ' + err.message + '</div>';
+      }
+    });
+
+    document.getElementById('logoutBtn').addEventListener('click', function() {
+      clearToken(); showLogin();
+    });
+
+    /* ═══ Tabs ═══ */
+    document.querySelectorAll('.tab').forEach(function(t) {
+      t.addEventListener('click', function() {
+        document.querySelectorAll('.tab').forEach(function(x) { x.classList.remove('active'); });
+        document.querySelectorAll('.tab-content').forEach(function(x) { x.classList.remove('active'); });
+        t.classList.add('active');
+        document.getElementById('tab-' + t.dataset.tab).classList.add('active');
+      });
+    });
+
+    /* ═══ Editor (Quill) ═══ */
+    var quill;
+    function initEditor() {
+      if (quill) return;
+      quill = new Quill('#editor', {
+        theme: 'snow',
+        modules: {
+          toolbar: [
+            [{ header: [2, 3, false] }],
+            ['bold', 'italic', 'underline'],
+            [{ list: 'ordered' }, { list: 'bullet' }],
+            ['blockquote', 'link'],
+            ['clean']
+          ]
+        },
+        placeholder: 'Cole aqui o texto gerado por IA ou escreva. Use cabeçalhos H2/H3 para organizar.'
+      });
+    }
+
+    /* ═══ Slug + preview ═══ */
+    function slugify(s) {
+      return s.toLowerCase()
+        .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+        .replace(/[^a-z0-9\s-]/g,'').trim()
+        .replace(/\s+/g,'-').replace(/-+/g,'-');
+    }
+
+    document.getElementById('previewBtn').addEventListener('click', function() {
+      var titulo = document.getElementById('titulo').value;
+      var html = quill ? quill.root.innerHTML : '';
+      document.getElementById('previewInner').innerHTML =
+        '<button class="preview-close" onclick="document.getElementById(\'previewModal\').classList.remove(\'active\')">Fechar</button>' +
+        '<h2 style="font-size:2rem;">' + (titulo || 'Sem título') + '</h2>' + html;
+      document.getElementById('previewModal').classList.add('active');
+    });
+
+    /* ═══ Publicar ═══ */
+    document.getElementById('articleForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      var btn = document.getElementById('publishBtn');
+      var alert = document.getElementById('publishAlert');
+      btn.disabled = true; btn.textContent = 'Publicando...';
+      alert.innerHTML = '';
+
+      var payload = {
+        titulo: document.getElementById('titulo').value,
+        categoria: document.getElementById('categoria').value,
+        metaDesc: document.getElementById('metaDesc').value,
+        heroImageUrl: document.getElementById('heroImageUrl').value,
+        conteudo: quill ? quill.root.innerHTML : '',
+        slug: slugify(document.getElementById('titulo').value),
+        faq: [
+          { q: document.getElementById('q1').value, a: document.getElementById('a1').value },
+          { q: document.getElementById('q2').value, a: document.getElementById('a2').value },
+          { q: document.getElementById('q3').value, a: document.getElementById('a3').value }
+        ].filter(function(x){ return x.q && x.a; })
+      };
+
+      try {
+        var res = await fetch(ADMIN_API + '/articles/publish', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + getToken() },
+          body: JSON.stringify(payload)
+        });
+        var data = await res.json();
+        if (res.ok) {
+          alert.innerHTML = '<div class="alert success">Artigo publicado! Deploy ocorre em ~2min. URL: /blog/' + data.slug + '</div>';
+          document.getElementById('articleForm').reset();
+          if (quill) quill.setText('');
+          loadArticles();
+        } else {
+          alert.innerHTML = '<div class="alert error">' + (data.error || 'Erro ao publicar') + '</div>';
+        }
+      } catch(err) {
+        alert.innerHTML = '<div class="alert error">Erro: ' + err.message + '</div>';
+      } finally {
+        btn.disabled = false; btn.textContent = 'Publicar artigo';
+      }
+    });
+
+    /* ═══ Listar ═══ */
+    async function loadArticles() {
+      var c = document.getElementById('articlesList');
+      try {
+        var res = await fetch(ADMIN_API + '/articles', {
+          headers: { 'Authorization': 'Bearer ' + getToken() }
+        });
+        if (!res.ok) throw new Error('Erro ao listar');
+        var articles = await res.json();
+        if (!articles.length) {
+          c.innerHTML = '<p style="color:var(--stone); font-style:italic;">Nenhum artigo publicado ainda.</p>';
+          return;
+        }
+        c.innerHTML = articles.map(function(a) {
+          return '<div class="article-row"><span class="slug">' + a.slug + '</span>' +
+                 '<a href="/blog/' + a.slug + '" target="_blank">Ver →</a></div>';
+        }).join('');
+      } catch(err) {
+        c.innerHTML = '<p class="alert error">' + err.message + '</p>';
+      }
+    }
+
+    /* Fechar preview clicando fora */
+    document.getElementById('previewModal').addEventListener('click', function(e) {
+      if (e.target.id === 'previewModal') this.classList.remove('active');
+    });
+
+    /* Inicializar */
+    verifyToken();
+  </script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faça sua Encomenda | AD Home Design — Peças Autorais em BH</title>
+  <meta name="description" content="Encomende uma peça autoral da AD Home Design: quadros, esculturas, colares e cerâmicas feitas à mão. Atendimento para clientes, arquitetos e lojistas em Belo Horizonte.">
+  <meta name="keywords" content="encomenda decoração artesanal BH, encomenda peça autoral, peças sob medida arquitetos, cerâmica personalizada BH, quadro sob encomenda">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="geo.region" content="BR-MG">
+  <meta name="geo.placename" content="Belo Horizonte">
+  <link rel="canonical" href="https://adhomedesign.com.br/faca-sua-encomenda">
+
+  <meta property="og:title" content="Faça sua Encomenda — AD Home Design">
+  <meta property="og:description" content="Encomende peças autorais sob medida em BH. Atendimento para clientes, arquitetos e lojistas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adhomedesign.com.br/faca-sua-encomenda">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="AD Home Design">
+  <meta property="og:image" content="https://adhomedesign.com.br/img/og-encomenda.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://adhomedesign.com.br/img/og-encomenda.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://adhomedesign.com.br/"},{"@type":"ListItem","position":2,"name":"Faça sua Encomenda","item":"https://adhomedesign.com.br/faca-sua-encomenda"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ContactPage","name":"Faça sua Encomenda","description":"Atendimento para clientes finais, arquitetos/decoradores e lojistas","mainEntity":{"@id":"https://adhomedesign.com.br/#business"}}
+  </script>
+
+  <style>
+    .encomenda-wrap { padding: clamp(60px, 8vw, 120px) 0; }
+    .encomenda-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(40px, 6vw, 80px); }
+    @media (max-width: 900px) { .encomenda-grid { grid-template-columns: 1fr; } }
+
+    .perfil-selector { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
+    .perfil-selector button {
+      padding: 12px 20px; background: transparent; border: 1px solid var(--sand);
+      font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.72rem;
+      letter-spacing: var(--tracking-wide); text-transform: uppercase; color: var(--clay);
+      cursor: pointer; transition: var(--transition-silk);
+    }
+    .perfil-selector button:hover { border-color: var(--terracotta); color: var(--terracotta); }
+    .perfil-selector button.active { background: var(--terracotta); border-color: var(--terracotta); color: var(--cream); }
+
+    .form-intro { font-family: 'Lora', serif; font-style: italic; font-size: 1.02rem; color: var(--clay); margin-bottom: 30px; line-height: 1.7; }
+
+    .info-sidebar { padding: 40px 36px; background: var(--ivory); border-top: 3px solid var(--terracotta); }
+    .info-block { margin-bottom: 28px; }
+    .info-block:last-child { margin-bottom: 0; }
+    .info-label { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.64rem; letter-spacing: var(--tracking-ultra); text-transform: uppercase; color: var(--terracotta); margin-bottom: 8px; display: block; }
+    .info-value { font-family: 'Lora', serif; font-size: 1.02rem; color: var(--bark); line-height: 1.6; }
+    .info-value a { color: var(--bark); text-decoration: none; transition: var(--transition-silk); }
+    .info-value a:hover { color: var(--terracotta); }
+
+    .wa-big {
+      display: inline-flex; align-items: center; gap: 12px;
+      padding: 14px 26px; background: var(--moss); color: var(--cream);
+      font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.72rem;
+      letter-spacing: var(--tracking-wide); text-transform: uppercase;
+      text-decoration: none; transition: var(--transition-silk);
+    }
+    .wa-big:hover { background: var(--moss-dark); }
+    .wa-big svg { width: 18px; height: 18px; fill: currentColor; }
+
+    .form-submit {
+      padding: 16px 36px; background: var(--terracotta); color: var(--cream);
+      border: none; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.76rem;
+      letter-spacing: var(--tracking-wide); text-transform: uppercase; cursor: pointer;
+      transition: var(--transition-silk); display: inline-flex; align-items: center; gap: 12px;
+    }
+    .form-submit:hover { background: var(--terracotta-dark); }
+    .form-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="/" class="logo-mark"><em>ad</em> home design</a>
+      <nav><ul class="nav-main">
+        <li><a href="colecao">Coleção</a></li>
+        <li><a href="sobre">Sobre</a></li>
+        <li><a href="blog/">Blog</a></li>
+        <li><a href="faca-sua-encomenda" class="active nav-cta">Faça sua Encomenda</a></li>
+      </ul></nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <a href="/" onclick="closeMenu()">Início</a>
+    <a href="colecao" onclick="closeMenu()">Coleção</a>
+    <a href="sobre" onclick="closeMenu()">Sobre</a>
+    <a href="blog/" onclick="closeMenu()">Blog</a>
+    <a href="faca-sua-encomenda" onclick="closeMenu()" class="nav-cta-mobile">Faça sua Encomenda</a>
+  </div>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="/">Início</a><span class="sep">›</span><span class="current">Faça sua Encomenda</span>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="overline reveal">Vamos criar juntas?</span>
+      <h1 class="headline reveal">Faça sua <em>encomenda</em></h1>
+      <div class="divider divider-center reveal" style="background: var(--terracotta-light);"></div>
+      <p class="body-text reveal">Conta pra gente o que você tá imaginando. Criamos cada peça sob medida — no nosso tempo, com cuidado, pra fazer sentido pra você.</p>
+    </div>
+  </section>
+
+  <section class="encomenda-wrap">
+    <div class="container">
+      <div class="encomenda-grid">
+        <div class="reveal">
+          <span class="overline">Formulário de encomenda</span>
+          <h2 class="headline headline-sm">Primeiro, <em>quem é você?</em></h2>
+          <div class="divider"></div>
+
+          <div class="perfil-selector" role="tablist">
+            <button type="button" class="active" data-perfil="cliente" role="tab">🏠 Cliente final</button>
+            <button type="button" data-perfil="arquiteto" role="tab">✏️ Arquiteto(a) / Decorador(a)</button>
+            <button type="button" data-perfil="lojista" role="tab">🛍️ Lojista</button>
+          </div>
+
+          <p class="form-intro" id="formIntro">Preencha pra gente conhecer você e o que você quer. Respondemos em até 2 dias úteis, sempre com atenção.</p>
+
+          <form id="encomendaForm" novalidate>
+            <input type="hidden" name="perfil" id="perfilHidden" value="cliente">
+
+            <div class="form-field">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" name="nome" placeholder="Como devemos chamar você" required>
+            </div>
+
+            <div class="form-field">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            </div>
+
+            <div class="form-field">
+              <label for="telefone">WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(31) 99999-9999" required>
+            </div>
+
+            <div class="form-field">
+              <label for="servico" id="servicoLabel">Qual peça te interessa?</label>
+              <select id="servico" name="servico">
+                <option value="">Selecione...</option>
+                <option value="Quadros">Quadros (Adriana)</option>
+                <option value="Esculturas">Esculturas (Adriana)</option>
+                <option value="Colares">Colares (Adriana)</option>
+                <option value="Cerâmicas">Cerâmicas (Dani)</option>
+                <option value="Varios">Mais de um tipo</option>
+                <option value="Nao sei">Ainda não sei</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="mensagem" id="mensagemLabel">O que você tem em mente?</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Conta pra gente: a peça, o ambiente, o prazo ideal, tamanhos, cores..." rows="5"></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">
+              Enviar encomenda <span>→</span>
+            </button>
+          </form>
+        </div>
+
+        <aside class="info-sidebar reveal">
+          <div class="info-block">
+            <span class="info-label">Ou fale direto</span>
+            <a href="https://wa.me/5531000000000?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20AD%20Home%20Design%20e%20gostaria%20de%20fazer%20uma%20encomenda..." class="wa-big" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.638l4.726-1.394A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.37 0-4.567-.696-6.42-1.885l-.15-.096-3.098.913.86-3.187-.1-.153A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Chamar no WhatsApp
+            </a>
+          </div>
+          <div class="info-block">
+            <span class="info-label">E-mail</span>
+            <p class="info-value"><a href="mailto:contato@adhomedesign.com.br">contato@adhomedesign.com.br</a></p>
+          </div>
+          <div class="info-block">
+            <span class="info-label">Instagram</span>
+            <p class="info-value"><a href="https://www.instagram.com/adhomedesignoficial/" target="_blank" rel="noopener">@adhomedesignoficial</a></p>
+          </div>
+          <div class="info-block">
+            <span class="info-label">Atendimento</span>
+            <p class="info-value">Belo Horizonte e Região Metropolitana — MG. Encomendas pro Brasil inteiro sob consulta.</p>
+          </div>
+          <div class="info-block">
+            <span class="info-label">Prazo de resposta</span>
+            <p class="info-value">Em até 2 dias úteis. Encomendas: prazo varia por peça (informado no orçamento).</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo-mark"><em>ad</em> home design</a>
+          <p>Peças autorais e sustentáveis feitas à mão em Belo Horizonte. Uma colaboração entre Adriana Resende e Dani Debian.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/adhomedesignoficial/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+            <a href="https://wa.me/5531000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.638l4.726-1.394A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.37 0-4.567-.696-6.42-1.885l-.15-.096-3.098.913.86-3.187-.1-.153A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-section"><h5>Navegação</h5><ul>
+          <li><a href="/">Início</a></li><li><a href="colecao">Coleção</a></li>
+          <li><a href="sobre">Sobre</a></li><li><a href="blog/">Blog</a></li>
+          <li><a href="faca-sua-encomenda">Faça sua Encomenda</a></li>
+        </ul></div>
+        <div class="footer-section"><h5>Contato</h5><ul>
+          <li><a href="tel:+5531000000000">(31) 00000-0000</a></li>
+          <li><a href="mailto:contato@adhomedesign.com.br">contato@adhomedesign.com.br</a></li>
+          <li><span>Região Metropolitana de BH, MG</span></li>
+        </ul></div>
+        <div class="footer-section"><h5>Peças</h5><ul>
+          <li><a href="colecao?cat=quadros">Quadros</a></li>
+          <li><a href="colecao?cat=esculturas">Esculturas</a></li>
+          <li><a href="colecao?cat=colares">Colares</a></li>
+          <li><a href="colecao?cat=ceramicas">Cerâmicas</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AD Home Design. Todos os direitos reservados.</p>
+        <p>Adriana Resende · Dani Debian — BH / MG</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5531000000000" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.638l4.726-1.394A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.37 0-4.567-.696-6.42-1.885l-.15-.096-3.098.913.86-3.187-.1-.153A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+
+  <script src="js/main.js"></script>
+
+  <script>
+    (function () {
+      var perfilButtons = document.querySelectorAll('.perfil-selector button');
+      var perfilInput = document.getElementById('perfilHidden');
+      var formIntro = document.getElementById('formIntro');
+      var servicoLabel = document.getElementById('servicoLabel');
+      var mensagemLabel = document.getElementById('mensagemLabel');
+
+      var textos = {
+        cliente: {
+          intro: 'Preencha pra gente conhecer você e o que você quer. Respondemos em até 2 dias úteis, sempre com atenção.',
+          servico: 'Qual peça te interessa?',
+          mensagem: 'O que você tem em mente? (ambiente, peça, prazo ideal, tamanhos, cores...)'
+        },
+        arquiteto: {
+          intro: 'Temos condições especiais para parcerias com arquitetos e decoradores. Conta pra gente sobre o projeto — podemos criar peças exclusivas pra compor a proposta.',
+          servico: 'Tipo de peça para o projeto',
+          mensagem: 'Sobre o projeto: local, estilo, paleta, prazos, quantas peças, orçamento previsto...'
+        },
+        lojista: {
+          intro: 'Quer representar a AD Home Design na sua loja? Conta sobre o seu espaço e a gente conversa sobre valores de atacado, exclusividade regional e logística.',
+          servico: 'Categorias de peça de interesse',
+          mensagem: 'Sobre sua loja: nome, cidade, perfil de clientes, canais (físico/online), volume inicial estimado...'
+        }
+      };
+
+      function setPerfil(p) {
+        perfilInput.value = p;
+        perfilButtons.forEach(function (b) { b.classList.toggle('active', b.dataset.perfil === p); });
+        var t = textos[p];
+        if (t) {
+          formIntro.textContent = t.intro;
+          servicoLabel.textContent = t.servico;
+          mensagemLabel.textContent = t.mensagem;
+        }
+      }
+
+      perfilButtons.forEach(function (b) {
+        b.addEventListener('click', function () { setPerfil(b.dataset.perfil); });
+      });
+
+      // Pré-seleção via ?perfil=xxx na URL
+      var p = new URLSearchParams(window.location.search).get('perfil');
+      if (p && textos[p]) setPerfil(p);
+    })();
+  </script>
+</body>
+</html>

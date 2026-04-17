@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog AD Home Design | Processo Criativo, Materiais e Decoração Consciente</title>
+  <meta name="description" content="Reflexões, bastidores e inspirações sobre decoração artesanal, materiais naturais e processo criativo. Do ateliê da AD Home Design em BH pra sua casa.">
+  <meta name="keywords" content="blog decoração artesanal, processo criativo artesão, materiais naturais decoração, decoração consciente, ateliê artesanato BH">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="geo.region" content="BR-MG">
+  <meta name="geo.placename" content="Belo Horizonte">
+  <link rel="canonical" href="https://adhomedesign.com.br/blog/">
+
+  <meta property="og:title" content="Blog AD Home Design — Bastidores e Reflexões sobre Arte Artesanal">
+  <meta property="og:description" content="Processo criativo, materiais da natureza e decoração consciente — direto do ateliê da AD Home Design.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adhomedesign.com.br/blog/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="AD Home Design">
+  <meta property="og:image" content="https://adhomedesign.com.br/img/og-blog.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://adhomedesign.com.br/img/og-blog.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://adhomedesign.com.br/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://adhomedesign.com.br/blog/"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Blog","name":"Blog AD Home Design","description":"Reflexões sobre decoração artesanal, processo criativo e materiais naturais","url":"https://adhomedesign.com.br/blog/","publisher":{"@id":"https://adhomedesign.com.br/#business"}}
+  </script>
+
+  <style>
+    /* Carousel */
+    .carousel-section { padding: clamp(40px, 6vw, 80px) 0 0; overflow: hidden; max-width: 100%; }
+    .carousel-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+    .carousel-header .overline { margin-bottom: 0; }
+    .carousel-nav { display: flex; gap: 8px; }
+    .carousel-nav button { width: 40px; height: 40px; border: 1px solid var(--sand); background: transparent; color: var(--clay); cursor: pointer; transition: var(--transition-silk); font-size: 1rem; display: flex; align-items: center; justify-content: center; }
+    .carousel-nav button:hover { border-color: var(--terracotta); color: var(--terracotta); }
+    .carousel-track-wrapper { overflow: hidden; position: relative; width: 100%; }
+    .carousel-track { display: flex; gap: 28px; transition: transform 0.5s cubic-bezier(0.25,0.46,0.45,0.94); touch-action: pan-y; }
+    .carousel-track .blog-card { min-width: calc(33.333% - 18.67px); max-width: calc(33.333% - 18.67px); flex-shrink: 0; }
+    .carousel-dots { display: none; justify-content: center; gap: 8px; margin-top: 22px; }
+    .carousel-dots button { width: 8px; height: 8px; border-radius: 50%; border: 1px solid var(--stone); background: transparent; cursor: pointer; padding: 0; transition: var(--transition-silk); }
+    .carousel-dots button.active { background: var(--terracotta); border-color: var(--terracotta); }
+
+    /* Filter */
+    .filter-section { padding: clamp(50px, 7vw, 90px) 0 0; overflow: hidden; max-width: 100%; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 0; justify-content: center; border-bottom: 1px solid var(--sand); margin-bottom: 44px; }
+    .filter-btn { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.62rem; letter-spacing: var(--tracking-wide); text-transform: uppercase; color: var(--stone); background: none; border: none; border-bottom: 2px solid transparent; padding: 12px 20px; cursor: pointer; transition: var(--transition-silk); white-space: nowrap; }
+    .filter-btn:hover { color: var(--clay); }
+    .filter-btn.active { color: var(--terracotta); border-bottom-color: var(--terracotta); }
+
+    /* Grid */
+    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    .blog-card { transition: var(--transition-silk); }
+    .blog-card:hover { transform: translateY(-4px); }
+    .blog-card.hidden { display: none; }
+
+    .load-more-wrap { text-align: center; margin-top: 44px; }
+    .load-more-btn { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.68rem; letter-spacing: var(--tracking-wide); text-transform: uppercase; color: var(--clay); background: none; border: 1px solid var(--sand); padding: 14px 36px; cursor: pointer; transition: var(--transition-silk); }
+    .load-more-btn:hover { border-color: var(--terracotta); color: var(--terracotta); }
+
+    @media (max-width: 768px) {
+      .blog-grid { grid-template-columns: 1fr; }
+      .carousel-track { gap: 16px; }
+      .carousel-track .blog-card { min-width: calc(100% - 40px); max-width: calc(100% - 40px); }
+      .carousel-nav { display: none; }
+      .carousel-dots { display: flex; }
+      .filter-bar { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; margin: 0 -24px; padding: 0 24px; }
+      .filter-bar::-webkit-scrollbar { display: none; }
+      .filter-btn { padding: 12px 16px; flex-shrink: 0; }
+    }
+    @media (min-width: 769px) and (max-width: 1024px) {
+      .carousel-track .blog-card { min-width: calc(50% - 14px); max-width: calc(50% - 14px); }
+      .blog-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* CTA final */
+    .blog-cta-final { padding: clamp(80px, 10vw, 120px) 0; background: var(--bark); color: var(--cream); text-align: center; }
+    .blog-cta-final .overline { color: var(--terracotta-light); }
+    .blog-cta-final .headline { color: var(--cream); }
+    .blog-cta-final .headline em { color: var(--terracotta-light); }
+    .blog-cta-final .body-text { color: var(--sand); margin: 16px auto; text-align: center; }
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="../" class="logo-mark"><em>ad</em> home design</a>
+      <nav><ul class="nav-main">
+        <li><a href="../colecao">Coleção</a></li>
+        <li><a href="../sobre">Sobre</a></li>
+        <li><a href="./" class="active">Blog</a></li>
+        <li><a href="../faca-sua-encomenda" class="nav-cta">Faça sua Encomenda</a></li>
+      </ul></nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <a href="../" onclick="closeMenu()">Início</a>
+    <a href="../colecao" onclick="closeMenu()">Coleção</a>
+    <a href="../sobre" onclick="closeMenu()">Sobre</a>
+    <a href="./" onclick="closeMenu()">Blog</a>
+    <a href="../faca-sua-encomenda" onclick="closeMenu()" class="nav-cta-mobile">Faça sua Encomenda</a>
+  </div>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../">Início</a><span class="sep">›</span><span class="current">Blog</span>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="overline reveal">Do ateliê pra você</span>
+      <h1 class="headline reveal">Blog <em>AD Home</em></h1>
+      <div class="divider divider-center reveal" style="background: var(--terracotta-light);"></div>
+      <p class="body-text reveal">Reflexões, bastidores e inspirações sobre processo criativo, materiais da natureza e decoração consciente.</p>
+    </div>
+  </section>
+
+  <!-- Últimas publicações -->
+  <section class="carousel-section">
+    <div class="container">
+      <div class="carousel-header">
+        <span class="overline">Últimas publicações</span>
+        <div class="carousel-nav">
+          <button id="carouselPrev" aria-label="Anterior">←</button>
+          <button id="carouselNext" aria-label="Próximo">→</button>
+        </div>
+      </div>
+      <div class="carousel-track-wrapper">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- CAROUSEL_START -->
+          <article class="blog-card">
+            <div class="blog-card-img"><picture>
+    <source type="image/webp" srcset="img/pecas/ceramica-hero-frutas-400.webp 400w, img/pecas/ceramica-hero-frutas-800.webp 800w, img/pecas/ceramica-hero-frutas-1280.webp 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <source type="image/jpeg" srcset="img/pecas/ceramica-hero-frutas-400.jpg 400w, img/pecas/ceramica-hero-frutas-800.jpg 800w, img/pecas/ceramica-hero-frutas-1280.jpg 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <img src="img/pecas/ceramica-hero-frutas-800.jpg" alt="Processo de criação de peça artesanal única" loading="lazy">
+  </picture></div>
+            <div class="blog-card-body">
+              <span class="blog-card-cat">Processo Criativo</span>
+              <h2 class="blog-card-title"><a href="processo-peca-unica-artesanato">Como nasce uma peça única: o processo da AD Home</a></h2>
+              <p class="blog-card-excerpt">Do esboço à assinatura — um passeio pelos bastidores do nosso ateliê e das mãos que fazem cada peça.</p>
+              <span class="blog-card-date">10 de Abril, 2026</span>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-card-img"><picture>
+    <source type="image/webp" srcset="img/pecas/ceramica-colecao-colorida-400.webp 400w, img/pecas/ceramica-colecao-colorida-800.webp 800w, img/pecas/ceramica-colecao-colorida-1280.webp 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <source type="image/jpeg" srcset="img/pecas/ceramica-colecao-colorida-400.jpg 400w, img/pecas/ceramica-colecao-colorida-800.jpg 800w, img/pecas/ceramica-colecao-colorida-1280.jpg 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <img src="img/pecas/ceramica-colecao-colorida-800.jpg" alt="Materiais naturais usados em decoração artesanal" loading="lazy">
+  </picture></div>
+            <div class="blog-card-body">
+              <span class="blog-card-cat">Materiais e Natureza</span>
+              <h2 class="blog-card-title"><a href="materiais-naturais-decoracao-sustentavel">Materiais que contam história: madeira, pedra e argila</a></h2>
+              <p class="blog-card-excerpt">Por que escolhemos madeira maciça, pedra-sabão e argila — e como cada material carrega uma memória.</p>
+              <span class="blog-card-date">7 de Abril, 2026</span>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-card-img"><picture>
+    <source type="image/webp" srcset="img/pecas/ceramica-colecao-aguas-400.webp 400w, img/pecas/ceramica-colecao-aguas-800.webp 800w, img/pecas/ceramica-colecao-aguas-1280.webp 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <source type="image/jpeg" srcset="img/pecas/ceramica-colecao-aguas-400.jpg 400w, img/pecas/ceramica-colecao-aguas-800.jpg 800w, img/pecas/ceramica-colecao-aguas-1280.jpg 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <img src="img/pecas/ceramica-colecao-aguas-800.jpg" alt="Ambiente decorado com peças artesanais" loading="lazy">
+  </picture></div>
+            <div class="blog-card-body">
+              <span class="blog-card-cat">Decoração Consciente</span>
+              <h2 class="blog-card-title"><a href="decoracao-consciente-pecas-autorais">Decoração consciente: menos peças, mais história</a></h2>
+              <p class="blog-card-excerpt">O que é decoração consciente, por que escolher peças autorais e como compor um ambiente com alma.</p>
+              <span class="blog-card-date">3 de Abril, 2026</span>
+            </div>
+          </article>
+          <!-- CAROUSEL_END -->
+        </div>
+      </div>
+      <div class="carousel-dots" id="carouselDots">
+        <button class="active" aria-label="Slide 1"></button>
+        <button aria-label="Slide 2"></button>
+        <button aria-label="Slide 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter + Grid -->
+  <section class="filter-section" style="padding-bottom: clamp(80px, 10vw, 120px);">
+    <div class="container">
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="Processo Criativo">Processo Criativo</button>
+        <button class="filter-btn" data-filter="Materiais e Natureza">Materiais e Natureza</button>
+        <button class="filter-btn" data-filter="Decoração Consciente">Decoração Consciente</button>
+        <button class="filter-btn" data-filter="Bastidores do Ateliê">Bastidores do Ateliê</button>
+      </div>
+      <div class="blog-grid" id="blogGrid">
+        <!-- GRID_START -->
+        <article class="blog-card reveal" data-category="Processo Criativo">
+          <div class="blog-card-img"><picture>
+    <source type="image/webp" srcset="img/pecas/ceramica-hero-frutas-400.webp 400w, img/pecas/ceramica-hero-frutas-800.webp 800w, img/pecas/ceramica-hero-frutas-1280.webp 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <source type="image/jpeg" srcset="img/pecas/ceramica-hero-frutas-400.jpg 400w, img/pecas/ceramica-hero-frutas-800.jpg 800w, img/pecas/ceramica-hero-frutas-1280.jpg 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <img src="img/pecas/ceramica-hero-frutas-800.jpg" alt="Processo de criação de peça artesanal" loading="lazy">
+  </picture></div>
+          <div class="blog-card-body">
+            <span class="blog-card-cat">Processo Criativo</span>
+            <h2 class="blog-card-title"><a href="processo-peca-unica-artesanato">Como nasce uma peça única: o processo da AD Home</a></h2>
+            <p class="blog-card-excerpt">Do esboço à assinatura — um passeio pelos bastidores do nosso ateliê e das mãos que fazem cada peça.</p>
+            <span class="blog-card-date">10 de Abril, 2026</span>
+          </div>
+        </article>
+        <article class="blog-card reveal reveal-delay-1" data-category="Materiais e Natureza">
+          <div class="blog-card-img"><picture>
+    <source type="image/webp" srcset="img/pecas/ceramica-colecao-colorida-400.webp 400w, img/pecas/ceramica-colecao-colorida-800.webp 800w, img/pecas/ceramica-colecao-colorida-1280.webp 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <source type="image/jpeg" srcset="img/pecas/ceramica-colecao-colorida-400.jpg 400w, img/pecas/ceramica-colecao-colorida-800.jpg 800w, img/pecas/ceramica-colecao-colorida-1280.jpg 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <img src="img/pecas/ceramica-colecao-colorida-800.jpg" alt="Materiais naturais em decoração" loading="lazy">
+  </picture></div>
+          <div class="blog-card-body">
+            <span class="blog-card-cat">Materiais e Natureza</span>
+            <h2 class="blog-card-title"><a href="materiais-naturais-decoracao-sustentavel">Materiais que contam história: madeira, pedra e argila</a></h2>
+            <p class="blog-card-excerpt">Por que escolhemos madeira maciça, pedra-sabão e argila — e como cada material carrega uma memória.</p>
+            <span class="blog-card-date">7 de Abril, 2026</span>
+          </div>
+        </article>
+        <article class="blog-card reveal reveal-delay-2" data-category="Decoração Consciente">
+          <div class="blog-card-img"><picture>
+    <source type="image/webp" srcset="img/pecas/ceramica-colecao-aguas-400.webp 400w, img/pecas/ceramica-colecao-aguas-800.webp 800w, img/pecas/ceramica-colecao-aguas-1280.webp 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <source type="image/jpeg" srcset="img/pecas/ceramica-colecao-aguas-400.jpg 400w, img/pecas/ceramica-colecao-aguas-800.jpg 800w, img/pecas/ceramica-colecao-aguas-1280.jpg 1280w" sizes="(max-width:768px) 100vw, 33vw">
+    <img src="img/pecas/ceramica-colecao-aguas-800.jpg" alt="Decoração consciente com peças autorais" loading="lazy">
+  </picture></div>
+          <div class="blog-card-body">
+            <span class="blog-card-cat">Decoração Consciente</span>
+            <h2 class="blog-card-title"><a href="decoracao-consciente-pecas-autorais">Decoração consciente: menos peças, mais história</a></h2>
+            <p class="blog-card-excerpt">O que é decoração consciente, por que escolher peças autorais e como compor um ambiente com alma.</p>
+            <span class="blog-card-date">3 de Abril, 2026</span>
+          </div>
+        </article>
+        <!-- GRID_END -->
+      </div>
+      <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
+        <button class="load-more-btn" id="loadMoreBtn">Mostrar mais artigos</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section class="blog-cta-final">
+    <div class="container" style="max-width: 640px;">
+      <span class="overline">Viu algo que ressoou?</span>
+      <h2 class="headline headline-sm">Conheça a <em>coleção</em></h2>
+      <p class="body-text">Cada artigo aqui vira peça no ateliê. Se algo aqui te tocou, talvez a peça que você procura já esteja no nosso catálogo.</p>
+      <div style="margin-top: 28px;">
+        <a href="../colecao" class="btn btn-light">Ver a coleção <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../" class="logo-mark"><em>ad</em> home design</a>
+          <p>Peças autorais e sustentáveis feitas à mão em Belo Horizonte. Uma colaboração entre Adriana Resende e Dani Debian.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/adhomedesignoficial/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+            <a href="https://wa.me/5531000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.638l4.726-1.394A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.37 0-4.567-.696-6.42-1.885l-.15-.096-3.098.913.86-3.187-.1-.153A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-section"><h5>Navegação</h5><ul>
+          <li><a href="../">Início</a></li><li><a href="../colecao">Coleção</a></li>
+          <li><a href="../sobre">Sobre</a></li><li><a href="./">Blog</a></li>
+          <li><a href="../faca-sua-encomenda">Faça sua Encomenda</a></li>
+        </ul></div>
+        <div class="footer-section"><h5>Contato</h5><ul>
+          <li><a href="tel:+5531000000000">(31) 00000-0000</a></li>
+          <li><a href="mailto:contato@adhomedesign.com.br">contato@adhomedesign.com.br</a></li>
+          <li><span>Região Metropolitana de BH, MG</span></li>
+        </ul></div>
+        <div class="footer-section"><h5>Peças</h5><ul>
+          <li><a href="../colecao?cat=quadros">Quadros</a></li>
+          <li><a href="../colecao?cat=esculturas">Esculturas</a></li>
+          <li><a href="../colecao?cat=colares">Colares</a></li>
+          <li><a href="../colecao?cat=ceramicas">Cerâmicas</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AD Home Design. Todos os direitos reservados.</p>
+        <p>Adriana Resende · Dani Debian — BH / MG</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5531000000000" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.638l4.726-1.394A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.37 0-4.567-.696-6.42-1.885l-.15-.096-3.098.913.86-3.187-.1-.153A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+
+  <script src="../js/main.js"></script>
+  <script>
+    (function(){
+      /* Carousel */
+      var track = document.getElementById('carouselTrack');
+      var cards = track.children;
+      var prev = document.getElementById('carouselPrev');
+      var next = document.getElementById('carouselNext');
+      var dotsWrap = document.getElementById('carouselDots');
+      var dots = dotsWrap.querySelectorAll('button');
+      var current = 0;
+      var startX = 0, deltaX = 0, dragging = false;
+
+      function perView(){ if(innerWidth<=768)return 1; if(innerWidth<=1024)return 2; return 3; }
+      function gap(){ return innerWidth<=768 ? 16 : 28; }
+      function maxIdx(){ return Math.max(0, cards.length - perView()); }
+      function update(){
+        var pv = perView(), g = gap();
+        var w = track.parentElement.offsetWidth;
+        var cw = pv === 1 ? w - 40 : (w - g*(pv-1)) / pv;
+        track.style.transform = 'translateX(-' + (current*(cw+g)) + 'px)';
+        dots.forEach(function(d,i){ d.classList.toggle('active', i === current); });
+      }
+      prev.addEventListener('click', function(){ if(current>0){current--;update();} });
+      next.addEventListener('click', function(){ if(current<maxIdx()){current++;update();} });
+      dots.forEach(function(d,i){ d.addEventListener('click', function(){ current = Math.min(i, maxIdx()); update(); }); });
+      track.addEventListener('touchstart', function(e){ startX = e.touches[0].clientX; dragging = true; }, {passive:true});
+      track.addEventListener('touchmove', function(e){ if(dragging) deltaX = e.touches[0].clientX - startX; }, {passive:true});
+      track.addEventListener('touchend', function(){
+        if(Math.abs(deltaX) > 50){
+          if(deltaX < 0 && current < maxIdx()) current++;
+          else if(deltaX > 0 && current > 0) current--;
+          update();
+        }
+        dragging = false; deltaX = 0;
+      });
+      addEventListener('resize', function(){ current = Math.min(current, maxIdx()); update(); });
+      update();
+
+      /* Filter + Pagination */
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var gridCards = Array.from(document.querySelectorAll('#blogGrid .blog-card'));
+      var loadMoreBtn = document.getElementById('loadMoreBtn');
+      var loadMoreWrap = document.getElementById('loadMoreWrap');
+      var PER_PAGE = 6;
+      var filter = 'todos';
+      var visible = PER_PAGE;
+
+      function apply(){
+        var matched = gridCards.filter(function(c){ return filter === 'todos' || c.getAttribute('data-category') === filter; });
+        gridCards.forEach(function(c){ c.classList.add('hidden'); });
+        matched.forEach(function(c,i){ if(i < visible) c.classList.remove('hidden'); });
+        loadMoreWrap.style.display = visible < matched.length ? 'block' : 'none';
+      }
+      filterBtns.forEach(function(b){
+        b.addEventListener('click', function(){
+          filterBtns.forEach(function(x){ x.classList.remove('active'); });
+          b.classList.add('active');
+          filter = b.getAttribute('data-filter');
+          visible = PER_PAGE;
+          apply();
+        });
+      });
+      loadMoreBtn.addEventListener('click', function(){ visible += PER_PAGE; apply(); });
+      apply();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+{
+  "site_name": "AD Home Design",
+  "site_domain": "adhomedesign.com.br",
+  "site_tagline": "Peças autorais que carregam a alma da natureza",
+  "site_description": "Peças autorais e sustentáveis feitas à mão em Belo Horizonte: quadros, esculturas, colares e cerâmicas. AD Home Design — por Adriana Resende e Dani Debian.",
+  "site_lang": "pt-BR",
+  "site_locale": "pt_BR",
+
+  "founders": [
+    {
+      "name": "Adriana Resende",
+      "role": "Co-fundadora",
+      "responsibility": "Quadros, esculturas e colares"
+    },
+    {
+      "name": "Dani Debian",
+      "role": "Co-fundadora",
+      "responsibility": "Cerâmicas"
+    }
+  ],
+
+  "contact": {
+    "phone": "(31) 00000-0000",
+    "phone_international": "+5531000000000",
+    "email": "contato@adhomedesign.com.br",
+    "whatsapp": "5531000000000",
+    "whatsapp_message": "Olá! Vim pelo site da AD Home Design e gostaria de fazer uma encomenda...",
+    "address": "Região Metropolitana de Belo Horizonte, MG",
+    "city": "Belo Horizonte",
+    "state": "MG",
+    "instagram": "https://www.instagram.com/adhomedesignoficial/",
+    "instagram_handle": "@adhomedesignoficial",
+    "maps_embed": ""
+  },
+
+  "branding": {
+    "style": "orgânico, acolhedor, artesanal, sustentável, autoral",
+    "colors": {
+      "primary": "#B35A3A",
+      "primary_dark": "#7A3A22",
+      "primary_light": "#E8CFB8",
+      "accent": "#A68A5B",
+      "accent_dark": "#7A6438",
+      "moss": "#6B7A4F",
+      "moss_dark": "#4A5637",
+      "dark": "#2D2419",
+      "light": "#FAF8F5",
+      "light_alt": "#F0EDE8",
+      "sand": "#E8DFD0"
+    },
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "heading_weight": "300",
+      "body": "Lora",
+      "body_weight": "400",
+      "ui": "Inter",
+      "ui_weight": "400",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap"
+    },
+    "logo_text": "ad home design",
+    "copyright_year": "2026"
+  },
+
+  "services": [
+    {
+      "name": "Quadros",
+      "description": "Obras em molduras de madeira maciça e vidro antirreflexo, assinadas por Adriana Resende.",
+      "icon": "frame",
+      "by": "Adriana Resende"
+    },
+    {
+      "name": "Esculturas",
+      "description": "Peças em madeira e cordas naturais, orgânicas e escultóricas, para ambientes com alma.",
+      "icon": "sculpture",
+      "by": "Adriana Resende"
+    },
+    {
+      "name": "Colares",
+      "description": "Colares artesanais em pedra-sabão, ágata, madeira, sementes e tela — cada peça é única.",
+      "icon": "necklace",
+      "by": "Adriana Resende"
+    },
+    {
+      "name": "Cerâmicas",
+      "description": "Cerâmicas feitas à mão por Dani Debian — formas orgânicas que dialogam com a natureza.",
+      "icon": "ceramic",
+      "by": "Dani Debian"
+    }
+  ],
+
+  "audiences": [
+    {
+      "key": "client",
+      "label": "Cliente final",
+      "cta": "Quero uma peça pra minha casa",
+      "whatsapp_message": "Olá! Vim pelo site e gostaria de fazer uma encomenda para minha casa."
+    },
+    {
+      "key": "architect",
+      "label": "Arquiteto(a) / Decorador(a)",
+      "cta": "Peças para projetos",
+      "whatsapp_message": "Olá! Sou arquiteto(a)/decorador(a) e gostaria de conhecer as peças para um projeto."
+    },
+    {
+      "key": "reseller",
+      "label": "Lojista",
+      "cta": "Quero revender",
+      "whatsapp_message": "Olá! Tenho interesse em revender peças da AD Home Design. Podemos conversar?"
+    }
+  ],
+
+  "analytics": {
+    "ga4_id": ""
+  },
+
+  "blog": {
+    "categories": [
+      "Processo Criativo",
+      "Materiais e Natureza",
+      "Decoração Consciente",
+      "Bastidores do Ateliê"
+    ],
+    "articles_per_page": 6,
+    "cta_text": "Quer uma peça como essa no seu ambiente?",
+    "cta_button": "Faça sua encomenda",
+    "cta_url": "../faca-sua-encomenda"
+  },
+
+  "navigation": [
+    { "label": "Coleção", "href": "colecao" },
+    { "label": "Sobre", "href": "sobre" },
+    { "label": "Blog", "href": "blog/" },
+    { "label": "Faça sua Encomenda", "href": "faca-sua-encomenda" }
+  ],
+
+  "collection": {
+    "filters": ["Todos", "Quadros", "Esculturas", "Colares", "Cerâmicas"],
+    "default_filter": "Todos",
+    "layout": "grid"
+  },
+
+  "instagram_feed": {
+    "enabled": true,
+    "handle": "adhomedesignoficial",
+    "style": "estilista-de-sonhos",
+    "posts_count": 6
+  },
+
+  "testimonials": {
+    "enabled": true,
+    "source": "placeholder"
+  },
+
+  "seo": {
+    "home_title": "Decoração Artesanal em BH | Quadros e Cerâmicas — AD Home",
+    "home_description": "Peças autorais e sustentáveis feitas à mão em Belo Horizonte: quadros, esculturas, colares e cerâmicas por Adriana Resende e Dani Debian.",
+    "keywords": [
+      "decoração artesanal",
+      "decoração artesanal BH",
+      "decoração artesanal Belo Horizonte",
+      "quadros artesanais MG",
+      "cerâmicas artesanais",
+      "cerâmicas artesanais BH",
+      "colares artesanais",
+      "esculturas em madeira",
+      "peças autorais decoração",
+      "decoração sustentável",
+      "arte para arquitetos",
+      "peças para projetos de interiores"
+    ],
+    "og_image": "img/og-cover.jpg",
+    "geo_region": "BR-MG",
+    "geo_placename": "Belo Horizonte"
+  },
+
+  "schema": {
+    "types": ["LocalBusiness", "HomeAndConstructionBusiness", "Store"],
+    "area_served": [
+      "Belo Horizonte",
+      "Nova Lima",
+      "Contagem",
+      "Betim",
+      "Sabará",
+      "Região Metropolitana de Belo Horizonte",
+      "Minas Gerais"
+    ],
+    "knows_about": [
+      "decoração artesanal",
+      "cerâmica artesanal",
+      "quadros autorais",
+      "colares artesanais",
+      "esculturas em madeira",
+      "sustentabilidade no design",
+      "peças para arquitetos"
+    ],
+    "price_range": "$$-$$$"
+  },
+
+  "workers": {
+    "brevo_proxy": "",
+    "admin_api": ""
+  },
+
+  "integrations": {
+    "brevo_newsletter_list_id": null,
+    "brevo_contact_list_id": null
+  }
+}

@@ -1,0 +1,10 @@
+name = "adhome-brevo"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://adhomedesign.com.br"
+BREVO_CONTACT_LIST_ID = "0"
+
+# Secrets (configure via: wrangler secret put BREVO_API_KEY)
+# BREVO_API_KEY — chave da API do Brevo

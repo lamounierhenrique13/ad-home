@@ -1,0 +1,33 @@
+# Dependências
+node_modules/
+_scripts/node_modules/
+workers/*/node_modules/
+
+# Logs e arquivos de build
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Wrangler (Cloudflare Workers)
+.wrangler/
+.dev.vars
+
+# Secrets / ambiente
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cloudflare Pages / GitHub specific
+.cloudflare/
+
+# Output temporário
+_scripts/out/
+_scripts/out2/
+_scripts/optimized/

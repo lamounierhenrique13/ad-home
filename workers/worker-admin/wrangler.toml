@@ -1,0 +1,17 @@
+name = "adhome-admin"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://adhomedesign.com.br"
+GITHUB_OWNER = "SEU_USUARIO_GITHUB"
+GITHUB_REPO = "adhome-site"
+GITHUB_BRANCH = "main"
+TEMPLATE_PATH = "templates/TEMPLATE-ARTIGO.html"
+ARTICLES_DIR = "site/blog"
+SITE_DOMAIN = "adhomedesign.com.br"
+
+# Secrets (configure com: wrangler secret put NOME)
+#   ADMIN_PASSWORD_HASH  — SHA-256 hex da senha (echo -n "SENHA" | sha256sum)
+#   JWT_SECRET           — string aleatória longa (openssl rand -hex 32)
+#   GITHUB_TOKEN         — personal access token com escopo "repo"

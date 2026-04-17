@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITULO}} — AD Home Design</title>
+  <meta name="description" content="{{META_DESCRIPTION}}">
+  <meta name="keywords" content="{{KEYWORDS}}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="geo.region" content="BR-MG">
+  <meta name="geo.placename" content="Belo Horizonte">
+  <link rel="canonical" href="https://adhomedesign.com.br/blog/{{SLUG}}">
+
+  <meta property="og:title" content="{{TITULO}}">
+  <meta property="og:description" content="{{OG_DESCRIPTION}}">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://adhomedesign.com.br/blog/{{SLUG}}">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="AD Home Design">
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{OG_IMAGE_ALT}}">
+  <meta property="article:published_time" content="{{DATA_ISO}}">
+  <meta property="article:author" content="AD Home Design">
+  <meta property="article:section" content="{{CATEGORIA}}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{TITULO}}">
+  <meta name="twitter:description" content="{{OG_DESCRIPTION}}">
+  <meta name="twitter:image" content="{{OG_IMAGE}}">
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Article","headline":"{{TITULO}}","description":"{{META_DESCRIPTION}}","image":"{{OG_IMAGE}}","datePublished":"{{DATA_ISO}}","dateModified":"{{DATA_ISO}}","author":{"@type":"Organization","name":"AD Home Design"},"publisher":{"@type":"Organization","name":"AD Home Design","logo":{"@type":"ImageObject","url":"https://adhomedesign.com.br/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://adhomedesign.com.br/blog/{{SLUG}}"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://adhomedesign.com.br/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://adhomedesign.com.br/blog/"},{"@type":"ListItem","position":3,"name":"{{BREADCRUMB_CURTO}}","item":"https://adhomedesign.com.br/blog/{{SLUG}}"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{{FAQ_SCHEMA}}]}
+  </script>
+
+  <style>
+    .article-header {
+      padding: clamp(140px, 16vw, 200px) 0 clamp(40px, 6vw, 60px);
+      background: linear-gradient(135deg, var(--bark) 0%, var(--earth) 50%, var(--clay) 100%);
+      text-align: center; position: relative; overflow: hidden;
+    }
+    .article-header::before { content:''; position:absolute; top:-200px; right:-200px; width:600px; height:600px; background: radial-gradient(circle, rgba(179,90,58,0.15) 0%, transparent 70%); border-radius:50%; }
+    .article-header .overline { color: var(--terracotta-light); position: relative; z-index: 1; }
+    .article-header .headline { color: var(--cream); position: relative; z-index: 1; }
+    .article-header .headline em { color: var(--terracotta-light); }
+    .article-meta {
+      display: flex; justify-content: center; gap: 22px; margin-top: 20px;
+      font-family: 'Inter', sans-serif; font-weight: 300; font-size: 0.68rem;
+      letter-spacing: 0.08em; color: var(--sand); position: relative; z-index: 1;
+    }
+
+    .article-hero-image {
+      max-width: 900px; margin: -40px auto 0; position: relative; z-index: 2;
+      padding: 0 clamp(24px, 5vw, 80px);
+    }
+    .article-hero-image img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+
+    .article-content { padding: clamp(48px, 6vw, 80px) 0 clamp(80px, 10vw, 120px); }
+    .article-content h2 {
+      font-family: 'Cormorant Garamond', serif; font-weight: 500;
+      font-size: clamp(1.6rem, 3vw, 2rem); color: var(--bark);
+      margin: 48px 0 16px; line-height: 1.25;
+    }
+    .article-content h3 {
+      font-family: 'Cormorant Garamond', serif; font-weight: 500;
+      font-size: 1.3rem; color: var(--bark); margin: 32px 0 12px;
+    }
+    .article-content p {
+      font-family: 'Lora', serif; font-size: 1.1rem;
+      color: var(--earth); line-height: 1.85; margin-bottom: 20px;
+    }
+    .article-content ul, .article-content ol {
+      font-family: 'Lora', serif; font-size: 1.05rem;
+      color: var(--earth); line-height: 1.85; margin: 0 0 20px 24px;
+    }
+    .article-content li { margin-bottom: 8px; }
+    .article-content blockquote {
+      border-left: 3px solid var(--terracotta); padding: 16px 28px; margin: 32px 0;
+      font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.25rem;
+      color: var(--bark); line-height: 1.6; background: var(--ivory);
+    }
+    .article-content a { color: var(--terracotta); text-decoration: underline; text-underline-offset: 3px; }
+    .article-content a:hover { color: var(--terracotta-dark); }
+    .article-content strong { color: var(--bark); font-weight: 500; }
+    .article-content img { margin: 32px 0; }
+
+    .faq-section { padding: 48px 0 0; border-top: 1px solid var(--sand); margin-top: 48px; }
+    .faq-item { margin-bottom: 28px; }
+    .faq-item h3 {
+      font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.2rem;
+      color: var(--bark); margin-bottom: 10px;
+    }
+    .faq-item p {
+      font-family: 'Lora', serif; font-size: 1.05rem;
+      color: var(--earth); line-height: 1.8; margin: 0;
+    }
+    .article-cta {
+      background: var(--ivory); padding: 40px; text-align: center; margin: 48px 0;
+      border-left: 3px solid var(--terracotta);
+    }
+    .article-cta .overline { color: var(--terracotta); }
+    .article-cta h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.6rem; color: var(--bark); margin: 8px 0 16px; }
+    .article-cta h3 em { color: var(--terracotta); font-style: italic; }
+    .article-cta p { font-family: 'Lora', serif; color: var(--clay); margin-bottom: 20px; font-style: italic; }
+
+    .article-nav {
+      display: flex; justify-content: space-between; padding-top: 32px;
+      border-top: 1px solid var(--sand); margin-top: 40px;
+    }
+    .article-nav a {
+      font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.72rem;
+      letter-spacing: var(--tracking-wide); text-transform: uppercase;
+      color: var(--clay); text-decoration: none; transition: var(--transition-silk);
+    }
+    .article-nav a:hover { color: var(--terracotta); }
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="../" class="logo-mark"><em>ad</em> home design</a>
+      <nav><ul class="nav-main">
+        <li><a href="../colecao">Coleção</a></li>
+        <li><a href="../sobre">Sobre</a></li>
+        <li><a href="./" class="active">Blog</a></li>
+        <li><a href="../faca-sua-encomenda" class="nav-cta">Faça sua Encomenda</a></li>
+      </ul></nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <a href="../" onclick="closeMenu()">Início</a>
+    <a href="../colecao" onclick="closeMenu()">Coleção</a>
+    <a href="../sobre" onclick="closeMenu()">Sobre</a>
+    <a href="./" onclick="closeMenu()">Blog</a>
+    <a href="../faca-sua-encomenda" onclick="closeMenu()" class="nav-cta-mobile">Faça sua Encomenda</a>
+  </div>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../">Início</a><span class="sep">›</span><a href="./">Blog</a><span class="sep">›</span><span class="current">{{BREADCRUMB_CURTO}}</span>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container-blog">
+      <span class="overline reveal">{{CATEGORIA}}</span>
+      <h1 class="headline reveal" style="font-size: clamp(1.8rem, 4vw, 2.8rem);">{{TITULO_HTML}}</h1>
+      <div class="article-meta reveal">
+        <span>{{DATA_DISPLAY}}</span>
+        <span>•</span>
+        <span>{{TEMPO_LEITURA}} min de leitura</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="article-hero-image reveal">
+    <img src="{{HERO_IMAGE}}" alt="{{HERO_IMAGE_ALT}}">
+  </div>
+
+  <article class="article-content">
+    <div class="container-blog">
+      {{CONTEUDO}}
+
+      <div class="article-cta reveal">
+        <span class="overline">Quer uma peça assim?</span>
+        <h3>Faça sua <em>encomenda</em></h3>
+        <p>Cada peça da AD Home é única e pode ser feita sob medida pra você.</p>
+        <a href="../faca-sua-encomenda" class="btn btn-primary">Fazer minha encomenda <span class="arrow">→</span></a>
+      </div>
+
+      <section class="faq-section reveal">
+        <span class="overline">Perguntas Frequentes</span>
+        {{FAQ_HTML}}
+      </section>
+
+      <nav class="article-nav reveal">
+        <a href="./">← Voltar ao blog</a>
+        <a href="../colecao">Ver coleção →</a>
+      </nav>
+    </div>
+  </article>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../" class="logo-mark"><em>ad</em> home design</a>
+          <p>Peças autorais e sustentáveis feitas à mão em Belo Horizonte. Uma colaboração entre Adriana Resende e Dani Debian.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/adhomedesignoficial/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+            <a href="https://wa.me/5531000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.638l4.726-1.394A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.37 0-4.567-.696-6.42-1.885l-.15-.096-3.098.913.86-3.187-.1-.153A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-section"><h5>Navegação</h5><ul>
+          <li><a href="../">Início</a></li><li><a href="../colecao">Coleção</a></li>
+          <li><a href="../sobre">Sobre</a></li><li><a href="./">Blog</a></li>
+          <li><a href="../faca-sua-encomenda">Faça sua Encomenda</a></li>
+        </ul></div>
+        <div class="footer-section"><h5>Contato</h5><ul>
+          <li><a href="tel:+5531000000000">(31) 00000-0000</a></li>
+          <li><a href="mailto:contato@adhomedesign.com.br">contato@adhomedesign.com.br</a></li>
+          <li><span>Região Metropolitana de BH, MG</span></li>
+        </ul></div>
+        <div class="footer-section"><h5>Peças</h5><ul>
+          <li><a href="../colecao?cat=quadros">Quadros</a></li>
+          <li><a href="../colecao?cat=esculturas">Esculturas</a></li>
+          <li><a href="../colecao?cat=colares">Colares</a></li>
+          <li><a href="../colecao?cat=ceramicas">Cerâmicas</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AD Home Design. Todos os direitos reservados.</p>
+        <p>Adriana Resende · Dani Debian — BH / MG</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5531000000000" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.638l4.726-1.394A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.37 0-4.567-.696-6.42-1.885l-.15-.096-3.098.913.86-3.187-.1-.153A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
